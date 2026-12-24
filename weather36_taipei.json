@@ -43,14 +43,6 @@
                         "elementName": "Wx",
                         "time": [
                             {
-                                "startTime": "2026-12-24 12:00:00",
-                                "endTime": "2026-12-24 18:00:00",
-                                "parameter": {
-                                    "parameterName": "多雲",
-                                    "parameterValue": "4"
-                                }
-                            },
-                            {
                                 "startTime": "2026-12-24 18:00:00",
                                 "endTime": "2026-12-25 06:00:00",
                                 "parameter": {
@@ -65,20 +57,20 @@
                                     "parameterName": "陰短暫雨",
                                     "parameterValue": "11"
                                 }
+                            },
+                            {
+                                "startTime": "2026-12-25 18:00:00",
+                                "endTime": "2026-12-26 06:00:00",
+                                "parameter": {
+                                    "parameterName": "陰短暫雨",
+                                    "parameterValue": "11"
+                                }
                             }
                         ]
                     },
                     {
                         "elementName": "PoP",
                         "time": [
-                            {
-                                "startTime": "2026-12-24 12:00:00",
-                                "endTime": "2026-12-24 18:00:00",
-                                "parameter": {
-                                    "parameterName": "10",
-                                    "parameterUnit": "百分比"
-                                }
-                            },
                             {
                                 "startTime": "2026-12-24 18:00:00",
                                 "endTime": "2026-12-25 06:00:00",
@@ -94,20 +86,20 @@
                                     "parameterName": "80",
                                     "parameterUnit": "百分比"
                                 }
+                            },
+                            {
+                                "startTime": "2026-12-25 18:00:00",
+                                "endTime": "2026-12-26 06:00:00",
+                                "parameter": {
+                                    "parameterName": "80",
+                                    "parameterUnit": "百分比"
+                                }
                             }
                         ]
                     },
                     {
                         "elementName": "MinT",
                         "time": [
-                            {
-                                "startTime": "2026-12-24 12:00:00",
-                                "endTime": "2026-12-24 18:00:00",
-                                "parameter": {
-                                    "parameterName": "22",
-                                    "parameterUnit": "C"
-                                }
-                            },
                             {
                                 "startTime": "2026-12-24 18:00:00",
                                 "endTime": "2026-12-25 06:00:00",
@@ -120,7 +112,15 @@
                                 "startTime": "2026-12-25 06:00:00",
                                 "endTime": "2026-12-25 18:00:00",
                                 "parameter": {
-                                    "parameterName": "14",
+                                    "parameterName": "13",
+                                    "parameterUnit": "C"
+                                }
+                            },
+                            {
+                                "startTime": "2026-12-25 18:00:00",
+                                "endTime": "2026-12-26 06:00:00",
+                                "parameter": {
+                                    "parameterName": "11",
                                     "parameterUnit": "C"
                                 }
                             }
@@ -129,13 +129,6 @@
                     {
                         "elementName": "CI",
                         "time": [
-                            {
-                                "startTime": "2026-12-24 12:00:00",
-                                "endTime": "2026-12-24 18:00:00",
-                                "parameter": {
-                                    "parameterName": "舒適"
-                                }
-                            },
                             {
                                 "startTime": "2026-12-24 18:00:00",
                                 "endTime": "2026-12-25 06:00:00",
@@ -149,20 +142,19 @@
                                 "parameter": {
                                     "parameterName": "寒冷至稍有寒意"
                                 }
+                            },
+                            {
+                                "startTime": "2026-12-25 18:00:00",
+                                "endTime": "2026-12-26 06:00:00",
+                                "parameter": {
+                                    "parameterName": "寒冷"
+                                }
                             }
                         ]
                     },
                     {
                         "elementName": "MaxT",
                         "time": [
-                            {
-                                "startTime": "2026-12-24 12:00:00",
-                                "endTime": "2026-12-24 18:00:00",
-                                "parameter": {
-                                    "parameterName": "26",
-                                    "parameterUnit": "C"
-                                }
-                            },
                             {
                                 "startTime": "2026-12-24 18:00:00",
                                 "endTime": "2026-12-25 06:00:00",
@@ -176,6 +168,14 @@
                                 "endTime": "2026-12-25 18:00:00",
                                 "parameter": {
                                     "parameterName": "19",
+                                    "parameterUnit": "C"
+                                }
+                            },
+                            {
+                                "startTime": "2026-12-25 18:00:00",
+                                "endTime": "2026-12-26 06:00:00",
+                                "parameter": {
+                                    "parameterName": "13",
                                     "parameterUnit": "C"
                                 }
                             }
